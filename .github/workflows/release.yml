@@ -67,7 +67,7 @@ jobs:
         # parallèle — le jour où une release avec zip existe, hacs.json pourra
         # basculer en zip_release (filename: dreame-vacuum-card.zip) pour livrer les
         # chunks aux utilisateurs HACS, et la validation HACS restera verte.
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           files: |
             dist-release/dreame-vacuum-card.js
