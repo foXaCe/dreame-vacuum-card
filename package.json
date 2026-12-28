@@ -42,7 +42,7 @@
         "playwright": "^1.61.1",
         "prettier": "^3.8.4",
         "replace-in-file": "^9.0.0",
-        "rollup": "^4.61.1",
+        "rollup": "^5.0.0",
         "rollup-plugin-serve": "^3.0.0",
         "tslib": "^2.8.1",
         "typescript": "^6.0.3",
